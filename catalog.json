@@ -1,15 +1,15 @@
 {
-  "version": 1,
+  "version": 2,
   "synthetic": true,
   "note": "PILOT CATALOG - dummy entries only, not real apps",
   "apps": [
     {
       "id": "dummy-app-a",
       "name": "Dummy App A (synthetic)",
-      "version": "1.0",
-      "url": "https://github.com/newchances1987-oss/smartstart-pilot-synthetic/releases/download/pilot-v1/dummy-app-a-v1.apk",
-      "sha256": "043d11bcbf8b033e1cde5c3932e08eefb666c53ace3f540c71e984d0a4b80ce3",
-      "size": 1093
+      "version": "2.0",
+      "url": "https://github.com/newchances1987-oss/smartstart-pilot-synthetic/releases/download/pilot-v1/dummy-app-a-v2.apk",
+      "sha256": "02d5ed750a8d98bc8dbe8853eb309ee228e68d43a8d6be422b34ee9fd7c7ee69",
+      "size": 1107
     },
     {
       "id": "dummy-app-b",
